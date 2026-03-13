@@ -1,0 +1,20 @@
+# クローンしたリポジトリ（大容量のためPoC管理外）
+SysML-v2-API-Services/
+SysML-v2-Release/
+SysML-v2-API-Cookbook/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
